@@ -1,0 +1,11 @@
+2026-01-28;Mustafa ;anwesend
+2026-01-28 11:05:43.019739;MKR;anwesend
+m;anwesend
+MKR;anwesend
+Mustafa;anwesend
+2026-01-28,00:00 ;popy;anwesend
+2026-01-28,00:00:00 ;ole;anwesend
+2026-01-28,<class 'datetime.time'> ;popeye;anwesend
+2026-01-28 11:39:06.770916 ;popy;anwesend
+mkr;anwesend
+Bactar;anwesend

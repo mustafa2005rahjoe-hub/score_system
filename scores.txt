@@ -1,0 +1,6 @@
+MKR,100
+quebec,100
+popeye,80
+Dani,40
+karlhof,98
+mi,67
